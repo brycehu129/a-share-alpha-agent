@@ -22,25 +22,31 @@
       "report_date": "2026-12-01",
       "expected_date": "2026-12-01",
       "started_at": "2026-12-01T18:17:45.196871+08:00",
-      "updated_at": "2026-12-01T18:17:45.196871+08:00",
-      "status": "running",
+      "updated_at": "2026-12-01T18:20:09.663878+08:00",
+      "status": "failed",
       "data_date": null,
-      "issues": [],
-      "url": "https://github.com/brycehu129/a-share-alpha-agent/actions/runs/20261201101708"
+      "issues": [
+        "整理任务未成功结束，请查看运行记录中的失败步骤。"
+      ],
+      "url": "https://github.com/brycehu129/a-share-alpha-agent/actions/runs/20261201101708",
+      "finished_at": "2026-12-01T18:20:09.663878+08:00"
     }
   },
-  "updated_at": "2026-12-01T18:17:45.196871+08:00",
+  "updated_at": "2026-12-01T18:20:09.663878+08:00",
   "latest_run": {
     "id": "20261201101708-1",
     "slot": "close",
     "report_date": "2026-12-01",
     "expected_date": "2026-12-01",
     "started_at": "2026-12-01T18:17:45.196871+08:00",
-    "updated_at": "2026-12-01T18:17:45.196871+08:00",
-    "status": "running",
+    "updated_at": "2026-12-01T18:20:09.663878+08:00",
+    "status": "failed",
     "data_date": null,
-    "issues": [],
-    "url": "https://github.com/brycehu129/a-share-alpha-agent/actions/runs/20261201101708"
+    "issues": [
+      "整理任务未成功结束，请查看运行记录中的失败步骤。"
+    ],
+    "url": "https://github.com/brycehu129/a-share-alpha-agent/actions/runs/20261201101708",
+    "finished_at": "2026-12-01T18:20:09.663878+08:00"
   },
   "calendar": [
     {
@@ -318,19 +324,19 @@
       "finished_at": "2026-12-01T15:20:10.049897+08:00"
     },
     "close": {
-      "id": "20261201091707-1",
+      "id": "20261201101708-1",
       "slot": "close",
       "report_date": "2026-12-01",
       "expected_date": "2026-12-01",
-      "started_at": "2026-12-01T17:17:40.711874+08:00",
-      "updated_at": "2026-12-01T17:20:02.758371+08:00",
+      "started_at": "2026-12-01T18:17:45.196871+08:00",
+      "updated_at": "2026-12-01T18:20:09.663878+08:00",
       "status": "failed",
       "data_date": null,
       "issues": [
         "整理任务未成功结束，请查看运行记录中的失败步骤。"
       ],
-      "url": "https://github.com/brycehu129/a-share-alpha-agent/actions/runs/20261201091707",
-      "finished_at": "2026-12-01T17:20:02.758371+08:00"
+      "url": "https://github.com/brycehu129/a-share-alpha-agent/actions/runs/20261201101708",
+      "finished_at": "2026-12-01T18:20:09.663878+08:00"
     },
     "close_final": {
       "id": "20261130121711-1",
