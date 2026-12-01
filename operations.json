@@ -1,20 +1,16 @@
 {
   "reports": {
     "premarket": {
-      "id": "20261201031702-1",
+      "id": "20261201041702-1",
       "slot": "premarket",
       "report_date": "2026-12-01",
       "expected_date": "2026-11-30",
-      "started_at": "2026-12-01T11:17:46.970796+08:00",
-      "updated_at": "2026-12-01T11:20:46.435793+08:00",
-      "status": "partial",
+      "started_at": "2026-12-01T12:17:43.662034+08:00",
+      "updated_at": "2026-12-01T12:17:43.662034+08:00",
+      "status": "running",
       "data_date": null,
-      "issues": [
-        "行情日期尚未达到本报告要求，保留旧数据等待补齐。",
-        "盘前报告延迟补生成；以实际生成时间为准，不代表开盘前已知，也不回填开盘成交。"
-      ],
-      "url": "https://github.com/brycehu129/a-share-alpha-agent/actions/runs/20261201031702",
-      "finished_at": "2026-12-01T11:20:46.435793+08:00"
+      "issues": [],
+      "url": "https://github.com/brycehu129/a-share-alpha-agent/actions/runs/20261201041702"
     },
     "close": {
       "id": "20261130121711-1",
@@ -32,22 +28,18 @@
       "finished_at": "2026-11-30T20:20:36.578754+08:00"
     }
   },
-  "updated_at": "2026-12-01T11:20:46.435793+08:00",
+  "updated_at": "2026-12-01T12:17:43.662034+08:00",
   "latest_run": {
-    "id": "20261201031702-1",
+    "id": "20261201041702-1",
     "slot": "premarket",
     "report_date": "2026-12-01",
     "expected_date": "2026-11-30",
-    "started_at": "2026-12-01T11:17:46.970796+08:00",
-    "updated_at": "2026-12-01T11:20:46.435793+08:00",
-    "status": "partial",
+    "started_at": "2026-12-01T12:17:43.662034+08:00",
+    "updated_at": "2026-12-01T12:17:43.662034+08:00",
+    "status": "running",
     "data_date": null,
-    "issues": [
-      "行情日期尚未达到本报告要求，保留旧数据等待补齐。",
-      "盘前报告延迟补生成；以实际生成时间为准，不代表开盘前已知，也不回填开盘成交。"
-    ],
-    "url": "https://github.com/brycehu129/a-share-alpha-agent/actions/runs/20261201031702",
-    "finished_at": "2026-12-01T11:20:46.435793+08:00"
+    "issues": [],
+    "url": "https://github.com/brycehu129/a-share-alpha-agent/actions/runs/20261201041702"
   },
   "calendar": [
     {
